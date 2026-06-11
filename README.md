@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Valeriya 👋
 
-<!--
-**ValerieValentineVM/ValerieValentineVM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Operations & Partnerships Leader** — I turn ambiguous, early-stage initiatives
+into live, scalable programs, and I build the AI-driven systems that make them run.
 
-Here are some ideas to get you started:
+- 🚀 9+ years scaling content & operations for global platforms (10,000+ partners,
+  10 languages)
+- 🤖 AI-first by default — I design and ship AI systems rather than just use them
+- 🌍 Passionate about accessibility and equitable access to education & resources
+- 🗣️ Russian (native) · English (C2) · French (C1) · Portuguese (B1)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Lisbon, Portugal · [LinkedIn](https://www.linkedin.com/in/valeriya-mitroshenko/)
+
+This space is where I document the systems I build — see the repositories below.
